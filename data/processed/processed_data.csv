@@ -1,0 +1,506 @@
+Customer ID,Session ID,Audio Order,Audio ID,Audio Type,Type,ID,Name,Genre,Popularity
+5001,100520,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,100520,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5001,100520,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100520,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100520,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100520,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5001,100520,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,100520,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100520,9,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,100522,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100522,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5001,100522,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100522,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,100522,5,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100522,6,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100522,7,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5001,100522,8,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100522,9,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,100522,10,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100522,11,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100522,12,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5002,100525,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,4,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,5,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,6,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100525,7,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5004,100527,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5004,100527,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5004,100527,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5004,100527,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5004,100527,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5004,100527,6,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5004,100527,7,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5004,100527,8,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5004,100527,9,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5581,100538,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+5001,100542,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100542,2,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,100542,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100542,4,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100542,5,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,100542,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,100542,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,100542,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5002,100549,1,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,2,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,3,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,4,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,5,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,6,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,7,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,8,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100549,9,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5759,100556,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5759,100556,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5759,100556,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,100556,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5759,100556,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+5759,100556,6,101,Song,Song,Song-101,Dance All Night,Pop,1
+5759,100556,7,101,Song,Song,Song-101,Dance All Night,Pop,1
+6092,100579,1,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6092,100579,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6092,100579,3,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6092,100579,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6092,100579,5,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5581,100589,1,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+5581,100589,2,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+6584,100789,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+6584,100789,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6584,100789,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6584,100789,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6584,100789,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6584,100789,6,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6584,100789,7,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6584,100789,8,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6584,100789,9,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6584,100789,10,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6584,100789,11,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6584,100789,12,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6584,100789,13,101,Song,Song,Song-101,Dance All Night,Pop,1
+6584,100789,14,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6584,100789,15,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100823,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100823,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100823,3,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5001,100823,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,100823,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100823,6,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5002,100824,1,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5002,100824,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,100824,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5001,100832,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,100832,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100832,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100832,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,100832,5,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,100832,6,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6822,100934,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,100934,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,100934,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,100934,4,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6822,100934,5,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6824,100976,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,100976,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,100976,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,100976,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,100976,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+6824,100976,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,100976,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,100976,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,100976,9,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,100976,10,101,Song,Song,Song-101,Dance All Night,Pop,1
+6824,100979,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,100979,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,100979,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,100979,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,100979,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+6824,100979,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,100979,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,100979,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7087,101923,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+7087,101923,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+5759,101925,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5759,101925,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,7,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5759,101925,8,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5581,102092,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+5581,102092,2,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+6584,102129,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+6584,102129,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6584,102129,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6584,102129,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6584,102129,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6584,102129,6,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6584,102129,7,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6584,102129,8,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6584,102129,9,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6584,102129,10,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6584,102129,11,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6584,102129,12,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6092,102139,1,101,Podcast,Song,Song-101,Dance All Night,Pop,1
+6092,102139,2,102,Podcast,Song,Song-102,Unbreakable Beat,Pop,2
+6092,102139,3,103,Podcast,Song,Song-103,Sunset Boulevard,Pop,5
+6092,102139,4,203,Podcast,Podcast,Podcast-203,The Comedian's Corner,Comedy,20
+6822,102148,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,102148,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,102148,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,102148,4,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6822,102148,5,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6092,102152,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+5001,102199,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,102199,2,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5001,102199,3,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,102199,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,102199,5,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5001,102199,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5002,102293,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,102293,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5002,102293,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5001,102298,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5001,102298,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5001,102298,3,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5001,102298,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+5001,102298,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5001,102298,6,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,103012,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,103012,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,103012,3,101,Song,Song,Song-101,Dance All Night,Pop,1
+6824,103012,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,103012,5,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,103012,6,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,103012,7,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,103012,8,101,Song,Song,Song-101,Dance All Night,Pop,1
+7087,103229,1,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+7087,103229,2,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+7087,103229,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+7087,103229,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+7087,103229,5,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7087,103229,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7087,103229,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7087,103229,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7087,103291,1,203,Podcast,Podcast,Podcast-203,The Comedian's Corner,Comedy,20
+5001,103345,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,103345,2,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5001,103345,3,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,103345,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5001,103345,5,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5001,103345,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5001,103345,7,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6822,103376,1,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6822,103376,2,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6822,103376,3,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6822,103376,4,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6822,103376,5,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6824,103482,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6824,103482,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6824,103482,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6824,103482,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6824,103482,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+5267,105087,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5267,105087,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5267,105087,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105087,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5267,105087,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5267,105087,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5267,105087,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,105087,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,105089,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5267,105089,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5267,105089,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105089,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5267,105089,5,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5267,105089,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105089,7,101,Song,Song,Song-101,Dance All Night,Pop,1
+5267,105089,8,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5267,105089,9,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5338,105092,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,4,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,5,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,6,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,105092,7,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5404,105094,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5404,105094,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5404,105094,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5404,105094,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5404,105094,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5404,105094,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5404,105094,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5404,105094,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5761,105105,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+5267,105109,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,105109,2,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,105109,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,105109,4,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,105109,5,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,105109,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,105109,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,105109,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5338,105116,1,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,2,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,3,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,4,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,5,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,6,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,7,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5338,105116,8,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6029,105123,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6029,105123,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6029,105123,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6029,105123,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+6029,105123,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+6029,105123,6,101,Song,Song,Song-101,Dance All Night,Pop,1
+6406,105146,1,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6406,105146,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6406,105146,3,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6406,105146,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5761,105156,1,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+5761,105156,2,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+6586,105356,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+6586,105356,2,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6586,105356,3,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6586,105356,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6586,105356,5,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6586,105356,6,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6586,105356,7,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6586,105356,8,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6586,105356,9,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6586,105356,10,101,Song,Song,Song-101,Dance All Night,Pop,1
+6586,105356,11,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6586,105356,12,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105390,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5267,105390,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5267,105390,3,101,Song,Song,Song-101,Dance All Night,Pop,1
+5267,105390,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105390,5,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5338,105391,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5267,105399,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5267,105399,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5267,105399,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5267,105399,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5267,105399,5,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7158,105501,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,105501,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,105501,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,105501,4,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7224,105543,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,105543,2,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,105543,3,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,105543,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+7224,105543,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,105543,6,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7224,105543,7,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,105543,8,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,105543,9,101,Song,Song,Song-101,Dance All Night,Pop,1
+7224,105546,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,105546,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7224,105546,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,105546,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,105546,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+7224,105546,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,105546,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7224,105546,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7401,106490,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+7401,106490,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6029,106492,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6029,106492,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6029,106492,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6029,106492,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6029,106492,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6029,106492,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5761,106659,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+5761,106659,2,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+6586,106696,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+6586,106696,2,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6586,106696,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6586,106696,4,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6586,106696,5,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6586,106696,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6586,106696,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6586,106696,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6586,106696,9,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6586,106696,10,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6406,106706,1,101,Podcast,Song,Song-101,Dance All Night,Pop,1
+6406,106706,2,102,Podcast,Song,Song-102,Unbreakable Beat,Pop,2
+6406,106706,3,103,Podcast,Song,Song-103,Sunset Boulevard,Pop,5
+6406,106706,4,203,Podcast,Podcast,Podcast-203,The Comedian's Corner,Comedy,20
+7158,106715,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,106715,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,106715,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,106715,4,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7158,106715,5,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6406,106719,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+5267,106766,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,106766,2,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,106766,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5338,106860,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5338,106860,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+7224,107579,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,107579,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,107579,3,101,Song,Song,Song-101,Dance All Night,Pop,1
+7224,107579,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,107579,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,107579,6,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,107579,7,101,Song,Song,Song-101,Dance All Night,Pop,1
+7401,107796,1,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+7401,107796,2,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+7401,107796,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+7401,107796,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+7401,107796,5,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7401,107796,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7401,107796,7,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7401,107796,8,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7401,107858,1,203,Podcast,Podcast,Podcast-203,The Comedian's Corner,Comedy,20
+5267,107912,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,107912,2,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5267,107912,3,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,107912,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5267,107912,5,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5267,107912,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5267,107912,7,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+7158,107943,1,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7158,107943,2,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7158,107943,3,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7158,107943,4,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7224,108049,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7224,108049,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7224,108049,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7224,108049,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7224,108049,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+5763,109654,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5763,109654,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5763,109654,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5763,109654,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5763,109654,5,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5763,109654,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5763,109654,7,101,Song,Song,Song-101,Dance All Night,Pop,1
+5763,109656,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5763,109656,2,101,Song,Song,Song-101,Dance All Night,Pop,1
+5763,109656,3,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5763,109656,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5763,109656,5,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5763,109656,6,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5763,109656,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5826,109659,1,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,4,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,5,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,6,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109659,7,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5827,109661,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+5827,109661,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5827,109661,3,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5827,109661,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5827,109661,5,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5827,109661,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5827,109661,7,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6163,109672,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+5763,109676,1,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5763,109676,2,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5763,109676,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5763,109676,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+5763,109676,5,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5826,109683,1,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,2,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,3,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,4,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,5,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,6,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109683,7,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6229,109690,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6229,109690,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6229,109690,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,109690,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+6229,109690,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+6588,109713,1,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6588,109713,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6588,109713,3,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6588,109713,4,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6588,109713,5,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6163,109723,1,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+6821,109923,1,101,Song,Song,Song-101,Dance All Night,Pop,1
+6821,109923,2,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6821,109923,3,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6821,109923,4,105,Song,Song,Song-105,Pop Rocks,Pop,52
+6821,109923,5,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6821,109923,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6821,109923,7,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6821,109923,8,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6821,109923,9,101,Song,Song,Song-101,Dance All Night,Pop,1
+6821,109923,10,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6821,109923,11,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5763,109957,1,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5763,109957,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+5763,109957,3,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+5763,109957,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+5763,109957,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5826,109958,1,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+5826,109958,2,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5826,109958,3,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+5763,109966,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+5763,109966,2,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5763,109966,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+5763,109966,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7579,110068,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,110068,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,110068,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,110068,4,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7579,110068,5,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+7581,110110,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7581,110110,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7581,110110,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7581,110110,4,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7581,110110,5,101,Song,Song,Song-101,Dance All Night,Pop,1
+7581,110110,6,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7581,110110,7,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+7581,110110,8,101,Song,Song,Song-101,Dance All Night,Pop,1
+7581,110113,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7581,110113,2,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7581,110113,3,105,Song,Song,Song-105,Pop Rocks,Pop,52
+7581,110113,4,101,Song,Song,Song-101,Dance All Night,Pop,1
+7581,110113,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+7581,110113,6,205,Podcast,Podcast,Podcast-205,Investigating Darkness,True Crime,17
+7583,111057,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+7583,111057,2,202,Podcast,Podcast,Podcast-202,Laugh Out Loudcast,Comedy,8
+6229,111059,1,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,2,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6229,111059,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,4,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,5,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,6,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,7,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6229,111059,8,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6163,111226,1,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+6163,111226,2,204,Podcast,Podcast,Podcast-204,Crime Chronicles,True Crime,4
+6821,111263,1,102,Song,Song,Song-102,Unbreakable Beat,Pop,2
+6821,111263,2,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6821,111263,3,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+6821,111263,4,106,Song,Song,Song-106,My Old Dog and My True Love,Country,23
+6821,111263,5,107,Song,Song,Song-107,Dirt Road Romance,Country,30
+6821,111263,6,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+6821,111263,7,109,Song,Song,Song-109,Rise Above,Hip Hop,9
+6821,111263,8,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+6821,111263,9,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6821,111263,10,112,Song,Song,Song-112,Midnight Blues,Jazz,80
+6588,111273,1,101,Podcast,Song,Song-101,Dance All Night,Pop,1
+6588,111273,2,102,Podcast,Song,Song-102,Unbreakable Beat,Pop,2
+6588,111273,3,103,Song,Song,Song-103,Sunset Boulevard,Pop,5
+6588,111273,4,104,Song,Song,Song-104,Glowing Hearts,Pop,10
+7579,111282,1,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,111282,2,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,111282,3,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+7579,111282,4,111,Song,Song,Song-111,Moonlit Serenade,Jazz,63
+6588,111286,1,201,Podcast,Podcast,Podcast-201,Jokes on Jokes,Comedy,2
+5763,111333,1,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
+5763,111333,2,108,Song,Song,Song-108,Chase the Dream,Hip Hop,4
+5763,111333,3,110,Song,Song,Song-110,Boss Moves,Hip Hop,28
